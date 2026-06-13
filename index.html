@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Warrior Cats Text Simulator</title>
+    <link href="styles.css" rel="stylesheet" type="text/css" />
+    <link rel="icon" href="./images/Warrior Cats Text Simulator Logo.png">
+</head>
+
+<body id="main-container">
+
+    <h1>Warrior Cats Text Simulator</h1>
+    <div id="moon-counter">Moons: 0</div>
+    <div class="flex-container clans-div">
+        <div class="clan-div">
+            <h2>Riverclan</h2>
+            <img src="./images/Riverclan.png">
+            <div id="riverclan">Tree</div>
+        </div>
+
+        <div class="clan-div">
+            <h2>Shadowclan</h2>
+            <img src="./images/Shadowclan.png">
+            <div id="shadowclan">Tree</div>
+        </div>
+
+        <div class="clan-div">
+            <h2>Windclan</h2>
+            <img src="./images/Windclan-Logo.png">
+            <div id="windclan">Tree</div>
+        </div>
+
+        <div class="clan-div">
+            <h2>Thunderclan</h2>
+            <img src="./images/Thunderclan.png">
+            <div id="thunderclan">Tree</div>
+        </div>
+
+        <div class="clan-div">
+            <h2>Skyclan</h2>
+            <img src="./images/Skyclan.png">
+            <div id="skyclan">Tree</div>
+        </div>
+    </div>
+    <button onclick="ProgressMoon()" id="progress-button">Progress</button>
+    <br>
+    <label for="progress-input">Amount of moons to progress </label><input type="text" id="progress-input" placeholder="1">
+    <div class="flex-container">
+        <div id="family-display"></div>
+        <div id="log-display">
+            <h3>History:</h3>
+        </div>
+        <div id="cat-display"></div>
+    </div>
+    
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

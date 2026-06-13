@@ -1,0 +1,96 @@
+html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background: #1b1b32;
+    color: #cccccc;
+    font-size: 23px;
+    text-align: center;
+}
+
+h3 {
+    margin-bottom: 1rem;
+}
+
+.flex-container {
+    display: flex;
+    text-align: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.clan-div {
+    flex: 1;
+    /* Allow the divs to grow equally within the container */
+    padding: 10px;
+    /* Optional: Add spacing between images */
+}
+
+.clan-div div {
+    transition: text-shadow 0.3s ease-in-out
+}
+
+.clan-div img {
+    max-width: 50%;
+    height: auto;
+}
+
+#progress-button {
+    width: 20%;
+    height: 3rem;
+    font-size: 30px;
+}
+
+#cat-display {
+    width: 30%;
+    border: 5px solid white;
+    text-align: center;
+}
+
+#log-display {
+    width: 30%;
+    border: 5px solid white;
+    text-align: center;
+}
+
+#family-display {
+    width: 30%;
+    border: 5px solid white;
+    text-align: center;
+}
+
+.riverclan-glow:hover {
+    cursor: grab;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #000080, 0 0 40px #000080, 0 0 50px #000080, 0 0 60px #000080, 0 0 70px #000080;
+}
+
+.shadowclan-glow:hover {
+    cursor: grab;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #800080, 0 0 40px #800080, 0 0 50px #800080, 0 0 60px #800080, 0 0 70px #800080;
+}
+
+.windclan-glow:hover {
+    cursor: grab;
+    text-shadow: 0 0 10px #d6d6d6, 0 0 20px #fff, 0 0 30px #a8a800, 0 0 40px #a8a800, 0 0 50px #a8a800, 0 0 60px #a8a800, 0 0 70px #a8a800;
+}
+
+.thunderclan-glow:hover {
+    cursor: grab;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #008000, 0 0 40px #008000, 0 0 50px #008000, 0 0 60px #008000, 0 0 70px #008000;
+}
+
+.skyclan-glow:hover {
+    cursor: grab;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #87CEEB, 0 0 40px #87CEEB, 0 0 50px #87CEEB, 0 0 60px #87CEEB, 0 0 70px #87CEEB;
+}
+
+.cat-display-button {
+    width: 75px;
+    height: 75px;
+    border: 5px solid black;
+}
+
+#kill-button {
+}
